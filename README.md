@@ -40,7 +40,7 @@ A professional, secure, and real-time art marketplace and auction system built w
    - Create a `.env` file with `VITE_API_URL=http://localhost:5000/api`
    - `npm run dev`
 
-## Deployment
+#### Deployment
 
 - **Frontend**: Ready for deployment on **Netlify** (includes `netlify.toml`).
 - **Backend**: Ready for deployment on **Render**, **Railway**, or **AWS**.
